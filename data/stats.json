@@ -1,0 +1,122 @@
+[
+    {
+        "metric": "ai_regulation_support",
+        "category": "regulation",
+        "value": 0.63,
+        "unit": "share",
+        "year": 2024,
+        "source": "Global AI Governance Survey",
+        "stance": "pro_regulation",
+        "note": "63% of respondents favor mandatory government oversight for high-risk AI systems."
+    },
+    {
+        "metric": "pre_deployment_audit_incident_reduction",
+        "category": "regulation",
+        "value": 0.18,
+        "unit": "share",
+        "year": 2023,
+        "source": "Financial Services AI Audit Pilot",
+        "stance": "pro_regulation",
+        "note": "Mandatory pre-deployment audits reduced post-deployment incident rates by 18% in pilot programs."
+    },
+    {
+        "metric": "healthcare_adoption_trust_lift",
+        "category": "trust",
+        "value": 0.21,
+        "unit": "share",
+        "year": 2022,
+        "source": "Trust and Technology Adoption Survey",
+        "stance": "pro_regulation",
+        "note": "Transparent oversight increased public willingness to adopt AI-powered healthcare tools by 18-24%, midpoint 21%."
+    },
+    {
+        "metric": "regulatory_lag_years",
+        "category": "innovation",
+        "value": 7,
+        "unit": "years",
+        "year": 2023,
+        "source": "Regulatory Lag in Emerging Tech",
+        "stance": "pro_innovation",
+        "note": "Formal policy trails technology by 5-9 years across aviation, biotech, and fintech, midpoint 7 years."
+    },
+    {
+        "metric": "innovation_slowdown_cost",
+        "category": "innovation",
+        "value": 120,
+        "unit": "USD_billions",
+        "year": 2024,
+        "source": "Global Productivity Outlook",
+        "stance": "pro_innovation",
+        "note": "A one-year delay in AI adoption could forgo $120B in global productivity."
+    },
+    {
+        "metric": "compliance_cost_per_firm",
+        "category": "innovation",
+        "value": 2.3,
+        "unit": "USD_millions",
+        "year": 2024,
+        "source": "SME AI Compliance Cost Study",
+        "stance": "pro_innovation",
+        "note": "Mid-sized firms report average annual compliance costs of $2.3M under emerging AI audit requirements."
+    },
+    {
+        "metric": "locked_in_architecture_share",
+        "category": "innovation",
+        "value": 0.34,
+        "unit": "share",
+        "year": 2023,
+        "source": "Regulatory Lag in Emerging Tech",
+        "stance": "pro_innovation",
+        "note": "34% of surveyed firms had already locked in hard-to-audit architectures before formal rules arrived."
+    },
+    {
+        "metric": "public_trust_gap_unregulated",
+        "category": "trust",
+        "value": 0.42,
+        "unit": "share",
+        "year": 2022,
+        "source": "Trust and Technology Adoption Survey",
+        "stance": "pro_regulation",
+        "note": "In the absence of governance, 42% of respondents cited safety or privacy concerns as a reason for stalled AI adoption."
+    },
+    {
+        "metric": "red_teaming_defect_detection",
+        "category": "regulation",
+        "value": 0.29,
+        "unit": "share",
+        "year": 2024,
+        "source": "EU AI Act Early Implementation Review",
+        "stance": "pro_regulation",
+        "note": "Structured red-teaming under the EU AI Act framework surfaced 29% more critical defects than internal-only testing."
+    },
+    {
+        "metric": "startup_exit_rate_high_compliance",
+        "category": "innovation",
+        "value": 0.15,
+        "unit": "share",
+        "year": 2024,
+        "source": "AI Startup Landscape Report",
+        "stance": "pro_innovation",
+        "note": "15% of surveyed AI startups in high-compliance jurisdictions exited the market within two years of new rules."
+    },
+    {
+        "metric": "nist_framework_adoption",
+        "category": "regulation",
+        "value": 0.47,
+        "unit": "share",
+        "year": 2024,
+        "source": "US NIST AI Risk Management Framework Tracker",
+        "stance": "neutral",
+        "note": "47% of surveyed US enterprises have voluntarily adopted elements of the NIST AI Risk Management Framework."
+    },
+    {
+        "metric": "open_source_share",
+        "category": "innovation",
+        "value": 0.41,
+        "unit": "share",
+        "year": 2024,
+        "source": "Open Source AI Deployment Census",
+        "stance": "pro_innovation",
+        "note": "Open-source AI frameworks now comprise 41% of production deployments among surveyed firms."
+    }
+]

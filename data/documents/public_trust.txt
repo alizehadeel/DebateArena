@@ -1,0 +1,7 @@
+Surveys on public attitudes toward AI consistently show a gap between excitement about specific applications (medical diagnostics, translation) and broad unease about AI's role in employment and decision-making authority. This split makes "public opinion on AI" a poor single data point — the answer depends heavily on which use case is being asked about.
+
+Transparency measures, such as requiring disclosure when a user is interacting with an AI system rather than a human, are frequently cited as a low-cost trust-building step with broad public support across political and demographic lines, in contrast to more contested measures like mandatory algorithmic audits.
+
+Trust erosion tends to follow high-profile failure cases disproportionately, even when such failures are statistically rare relative to overall system usage. This asymmetry means a single well-publicized incident can shift public sentiment more than years of reliable operation.
+
+Some researchers distinguish between trust in AI capability (does it work) and trust in AI governance (is it being controlled responsibly) — arguing that many public trust interventions target the former when the latter is the actual source of concern.

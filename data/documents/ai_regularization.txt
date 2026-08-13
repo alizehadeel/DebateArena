@@ -1,0 +1,7 @@
+Proponents of binding AI regulation argue that voluntary industry commitments have consistently lagged behind deployment speed. Several jurisdictions have moved toward tiered risk frameworks, requiring stricter oversight for systems used in hiring, lending, and law enforcement, while leaving lower-risk consumer applications largely untouched.
+
+Critics of heavy-handed regulation contend that compliance costs disproportionately burden smaller labs and startups, entrenching the market position of a handful of well-resourced incumbents who can absorb legal and auditing overhead. This has been described as a form of unintentional regulatory capture.
+
+A middle-ground position favors outcome-based rules over prescriptive technical mandates: rather than specifying exact model architectures or training procedures, regulators would set measurable safety and transparency thresholds and let companies choose how to meet them. Supporters argue this preserves innovation flexibility while still creating enforceable accountability.
+
+Enforcement remains a major open question. Even well-designed rules are difficult to apply across borders, since model weights and inference APIs can be hosted in jurisdictions with lighter oversight. This has led some policy analysts to argue that international coordination, not any single country's domestic law, is the binding constraint on effective AI governance.

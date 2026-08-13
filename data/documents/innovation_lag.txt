@@ -1,0 +1,7 @@
+Historical technology waves — electricity, the internet, mobile computing — show a consistent pattern: productivity gains from a new general-purpose technology often take a decade or more to materialize in aggregate economic statistics, a phenomenon economists call the productivity paradox. Some researchers argue AI is following the same curve, with most current gains concentrated in narrow, easily measurable tasks rather than broad organizational transformation.
+
+Skeptics of the "regulation slows innovation" argument point out that clear rules can accelerate adoption by giving enterprises legal certainty to deploy systems they'd otherwise avoid over liability concerns. Ambiguous liability exposure, in this view, is itself a drag on innovation.
+
+Conversely, advocates for lighter regulatory touch cite cases where fast-moving smaller teams, unconstrained by lengthy compliance review, have been able to iterate on model safety techniques faster than larger, heavily audited organizations — suggesting speed and safety aren't always in tension.
+
+Talent migration data is often cited in this debate: engineers and researchers tend to move toward jurisdictions and companies with fewer deployment restrictions, which can shift where cutting-edge work happens without necessarily shifting who benefits from it.
